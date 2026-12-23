@@ -1,0 +1,14 @@
+{
+  "hidden_size": 384,
+  "depth": 2,
+  "dropout": 0.254859287128166,
+  "ffn_num_layers": 3,
+  "ffn_hidden_size": 512,
+  "activation": "ReLU",
+  "batch_size": 32,
+  "init_lr": 9.19151756657234e-06,
+  "max_lr": 0.0004932134261608616,
+  "final_lr": 8.86596014889066e-05,
+  "warmup_epochs": 1.0,
+  "attention_dim": 64
+}

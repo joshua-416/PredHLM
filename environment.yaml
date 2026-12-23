@@ -1,0 +1,24 @@
+name: predhlm
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.1.1
+      - scipy==1.17.1
+      - scikit-learn==1.6.1
+      - xgboost-cpu==2.1.4
+      - lightgbm==4.6.0
+      - catboost==1.2.8
+      - optuna==4.8.0
+      - rdkit==2023.9.2
+      - mordredcommunity==2.0.7
+      - EFGs==0.8.4
+      - networkx==3.6.1
+      - matplotlib==3.11.0
+      - joblib==1.5.3
+      - tqdm==4.67.3
+      - PyYAML==6.0.3

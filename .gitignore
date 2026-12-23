@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+*.swp
+# Install model files with download_models.py. Only commit the manifest.
+/model/*
+!/model/manifest.json
+!/model/README.md
+*.pt
+*.pth
+*.pkl
+*.ss
+*.safetensors
+*.zip
+*.log
+*.sqlite*
+results*/
+runs/
+shap_results/
+catboost_info/
+*_pred.csv
+predictions.csv
+predictions_attention.json

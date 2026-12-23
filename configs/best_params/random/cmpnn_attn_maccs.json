@@ -1,0 +1,14 @@
+{
+  "hidden_size": 512,
+  "depth": 4,
+  "dropout": 0.04632703834094574,
+  "ffn_num_layers": 1,
+  "ffn_hidden_size": 384,
+  "activation": "LeakyReLU",
+  "batch_size": 32,
+  "init_lr": 1.3583743152495622e-05,
+  "max_lr": 0.0002571806008554862,
+  "final_lr": 0.00010513789559927072,
+  "warmup_epochs": 2.0,
+  "attention_dim": 256
+}

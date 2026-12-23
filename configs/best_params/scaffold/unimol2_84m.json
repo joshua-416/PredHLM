@@ -1,0 +1,6 @@
+{
+  "lr": 4e-05,
+  "batch_size": 8,
+  "max_norm": 1.0,
+  "warmup_ratio": 0.1
+}

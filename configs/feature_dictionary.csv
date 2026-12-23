@@ -1,0 +1,340 @@
+feature,column_0based,family,definition,unit
+nAromAtom,0,Mordred,aromatic atoms count,count
+nAtom,1,Mordred,Atom count including H,count
+nSpiro,2,Mordred,number of spiro atoms,count
+nBridgehead,3,Mordred,number of bridgehead atoms,count
+nHetero,4,Mordred,number of hetero atoms,count
+nB,5,Mordred,number of B atoms,count
+nN,6,Mordred,number of N atoms,count
+nO,7,Mordred,number of O atoms,count
+nS,8,Mordred,number of S atoms,count
+nP,9,Mordred,number of P atoms,count
+nF,10,Mordred,number of F atoms,count
+nCl,11,Mordred,number of Cl atoms,count
+nBr,12,Mordred,number of Br atoms,count
+nI,13,Mordred,number of I atoms,count
+nX,14,Mordred,number of halogen atoms,count
+nBondsD,15,Mordred,number of double bonds in non-kekulized structure,count
+nBondsT,16,Mordred,number of triple bonds in non-kekulized structure,count
+nBondsKD,17,Mordred,number of double bonds in kekulized structure,count
+C1SP1,18,Mordred,SP carbon bound to 1 other carbon,count
+C2SP1,19,Mordred,SP carbon bound to 2 other carbons,count
+C1SP2,20,Mordred,SP2 carbon bound to 1 other carbon,count
+C2SP2,21,Mordred,SP2 carbon bound to 2 other carbons,count
+C3SP2,22,Mordred,SP2 carbon bound to 3 other carbons,count
+C1SP3,23,Mordred,SP3 carbon bound to 1 other carbon,count
+C2SP3,24,Mordred,SP3 carbon bound to 2 other carbons,count
+C3SP3,25,Mordred,SP3 carbon bound to 3 other carbons,count
+C4SP3,26,Mordred,SP3 carbon bound to 4 other carbons,count
+HybRatio,27,Mordred,Number of sp3 carbons divided by the total of sp2 and sp3 carbons,ratio
+nHBAcc,28,Mordred,Number of hydrogen-bond acceptors (CalcNumHBA),count
+nHBDon,29,Mordred,Number of hydrogen-bond donors (CalcNumHBD),count
+FilterItLogS,30,Mordred,Predicted aqueous logS from Filter-it,logS
+nRing,31,Mordred,ring count,count
+n3Ring,32,Mordred,3-membered ring count,count
+n4Ring,33,Mordred,4-membered ring count,count
+n5Ring,34,Mordred,5-membered ring count,count
+n6Ring,35,Mordred,6-membered ring count,count
+n7Ring,36,Mordred,7-membered ring count,count
+n8Ring,37,Mordred,8-membered ring count,count
+n9Ring,38,Mordred,9-membered ring count,count
+n10Ring,39,Mordred,10-membered ring count,count
+n11Ring,40,Mordred,11-membered ring count,count
+n12Ring,41,Mordred,12-membered ring count,count
+nG12Ring,42,Mordred,12-or-greater-membered ring count,count
+nHRing,43,Mordred,hetero ring count,count
+n3HRing,44,Mordred,3-membered hetero ring count,count
+n4HRing,45,Mordred,4-membered hetero ring count,count
+n5HRing,46,Mordred,5-membered hetero ring count,count
+n6HRing,47,Mordred,6-membered hetero ring count,count
+n7HRing,48,Mordred,7-membered hetero ring count,count
+n8HRing,49,Mordred,8-membered hetero ring count,count
+n11HRing,50,Mordred,11-membered hetero ring count,count
+n3aRing,51,Mordred,3-membered aromatic ring count,count
+n4aRing,52,Mordred,4-membered aromatic ring count,count
+n5aRing,53,Mordred,5-membered aromatic ring count,count
+n6aRing,54,Mordred,6-membered aromatic ring count,count
+n7aRing,55,Mordred,7-membered aromatic ring count,count
+naHRing,56,Mordred,aromatic hetero ring count,count
+n6aHRing,57,Mordred,6-membered aromatic hetero ring count,count
+nARing,58,Mordred,aliphatic ring count,count
+n5ARing,59,Mordred,5-membered aliphatic ring count,count
+n6ARing,60,Mordred,6-membered aliphatic ring count,count
+nAHRing,61,Mordred,aliphatic hetero ring count,count
+n5AHRing,62,Mordred,5-membered aliphatic hetero ring count,count
+n6AHRing,63,Mordred,6-membered aliphatic hetero ring count,count
+nFRing,64,Mordred,fused ring count,count
+n5FRing,65,Mordred,5-membered fused ring count,count
+n6FRing,66,Mordred,6-membered fused ring count,count
+n7FRing,67,Mordred,7-membered fused ring count,count
+n8FRing,68,Mordred,8-membered fused ring count,count
+n9FRing,69,Mordred,9-membered fused ring count,count
+n10FRing,70,Mordred,10-membered fused ring count,count
+n11FRing,71,Mordred,11-membered fused ring count,count
+n12FRing,72,Mordred,12-membered fused ring count,count
+nG12FRing,73,Mordred,12-or-greater-membered fused ring count,count
+nFHRing,74,Mordred,fused hetero ring count,count
+n6FHRing,75,Mordred,6-membered fused hetero ring count,count
+n7FHRing,76,Mordred,7-membered fused hetero ring count,count
+n10FHRing,77,Mordred,10-membered fused hetero ring count,count
+n11FHRing,78,Mordred,11-membered fused hetero ring count,count
+nG12FHRing,79,Mordred,12-or-greater-membered fused hetero ring count,count
+nFaRing,80,Mordred,aromatic fused ring count,count
+n8FaRing,81,Mordred,8-membered aromatic fused ring count,count
+n9FaRing,82,Mordred,9-membered aromatic fused ring count,count
+n10FaRing,83,Mordred,10-membered aromatic fused ring count,count
+n11FaRing,84,Mordred,11-membered aromatic fused ring count,count
+n12FaRing,85,Mordred,12-membered aromatic fused ring count,count
+nG12FaRing,86,Mordred,12-or-greater-membered aromatic fused ring count,count
+n10FaHRing,87,Mordred,10-membered aromatic fused hetero ring count,count
+nFARing,88,Mordred,aliphatic fused ring count,count
+n8FARing,89,Mordred,8-membered aliphatic fused ring count,count
+n9FARing,90,Mordred,9-membered aliphatic fused ring count,count
+n10FARing,91,Mordred,10-membered aliphatic fused ring count,count
+n12FARing,92,Mordred,12-membered aliphatic fused ring count,count
+nG12FARing,93,Mordred,12-or-greater-membered aliphatic fused ring count,count
+nFAHRing,94,Mordred,aliphatic fused hetero ring count,count
+n10FAHRing,95,Mordred,10-membered aliphatic fused hetero ring count,count
+nG12FAHRing,96,Mordred,12-or-greater-membered aliphatic fused hetero ring count,count
+nRot,97,Mordred,rotatable bonds count,count
+RotRatio,98,Mordred,Rotatable bonds divided by heavy-atom bonds,ratio
+SLogP,99,Mordred,Wildman-Crippen LogP,logP
+TopoPSA(NO),100,Mordred,topological polar surface area (use only nitrogen and oxygen),Å²
+TopoPSA,101,Mordred,Topological polar surface area including S and P,Å²
+AMW,102,Mordred,Exact molecular mass divided by the number of atoms including H,Da/atom
+EFG:C#C,103,EFG,EFGs fragment count for label C#C,count
+EFG:C#C/C=N/N/C(N)=N/S(=O)=O,104,EFG,EFGs fragment count for label C#C/C=N/N/C(N)=N/S(=O)=O,count
+EFG:C#CC=C,105,EFG,EFGs fragment count for label C#CC=C,count
+EFG:C010,106,EFG,EFGs fragment count for label C010,count
+EFG:C020,107,EFG,EFGs fragment count for label C020,count
+EFG:C030,108,EFG,EFGs fragment count for label C030,count
+EFG:C040,109,EFG,EFGs fragment count for label C040,count
+EFG:C1OOCOO1,110,EFG,EFGs fragment count for label C1OOCOO1,count
+EFG:C=C,111,EFG,EFGs fragment count for label C=C,count
+EFG:C=C(C#N)C(N)=O,112,EFG,EFGs fragment count for label C=C(C#N)C(N)=O,count
+EFG:C=C(C(N)=O)C(N)=O,113,EFG,EFGs fragment count for label C=C(C(N)=O)C(N)=O,count
+EFG:C=C(O)C(N)=O,114,EFG,EFGs fragment count for label C=C(O)C(N)=O,count
+EFG:C=C/C#N,115,EFG,EFGs fragment count for label C=C/C#N,count
+EFG:C=C/C(=O)NO,116,EFG,EFGs fragment count for label C=C/C(=O)NO,count
+EFG:C=C/C(=O)NS(=O)=O,117,EFG,EFGs fragment count for label C=C/C(=O)NS(=O)=O,count
+EFG:C=C/C(=O)O,118,EFG,EFGs fragment count for label C=C/C(=O)O,count
+EFG:C=C/C(N)=O,119,EFG,EFGs fragment count for label C=C/C(N)=O,count
+EFG:C=C/C=C,120,EFG,EFGs fragment count for label C=C/C=C,count
+EFG:C=C/C=C/C(N)=O,121,EFG,EFGs fragment count for label C=C/C=C/C(N)=O,count
+EFG:C=C/C=O,122,EFG,EFGs fragment count for label C=C/C=O,count
+EFG:C=C/S(=N)=O,123,EFG,EFGs fragment count for label C=C/S(=N)=O,count
+EFG:C=C/S(=O)=O,124,EFG,EFGs fragment count for label C=C/S(=O)=O,count
+EFG:C=C1C(=O)NC=NC1O,125,EFG,EFGs fragment count for label C=C1C(=O)NC=NC1O,count
+EFG:C=C1\OC(=O)NC1=O,126,EFG,EFGs fragment count for label C=C1\OC(=O)NC1=O,count
+EFG:C=CC(=O)C=C,127,EFG,EFGs fragment count for label C=CC(=O)C=C,count
+EFG:C=CC(=O)O,128,EFG,EFGs fragment count for label C=CC(=O)O,count
+EFG:C=CC(N)=O,129,EFG,EFGs fragment count for label C=CC(N)=O,count
+EFG:C=CC=O,130,EFG,EFGs fragment count for label C=CC=O,count
+EFG:C=COC(=N)N,131,EFG,EFGs fragment count for label C=COC(=N)N,count
+EFG:C=C\C(N)=O,132,EFG,EFGs fragment count for label C=C\C(N)=O,count
+EFG:C=N,133,EFG,EFGs fragment count for label C=N,count
+EFG:C=N/N,134,EFG,EFGs fragment count for label C=N/N,count
+EFG:C=N/NC=O,135,EFG,EFGs fragment count for label C=N/NC=O,count
+EFG:C=N/O,136,EFG,EFGs fragment count for label C=N/O,count
+EFG:C=NN,137,EFG,EFGs fragment count for label C=NN,count
+EFG:C=NNC=O,138,EFG,EFGs fragment count for label C=NNC=O,count
+EFG:C=NO,139,EFG,EFGs fragment count for label C=NO,count
+EFG:C=N[C@H](NC=O)C(N)=O,140,EFG,EFGs fragment count for label C=N[C@H](NC=O)C(N)=O,count
+EFG:C=O,141,EFG,EFGs fragment count for label C=O,count
+EFG:CC,142,EFG,EFGs fragment count for label CC,count
+EFG:CCC,143,EFG,EFGs fragment count for label CCC,count
+EFG:CCCC,144,EFG,EFGs fragment count for label CCCC,count
+EFG:CCCCC,145,EFG,EFGs fragment count for label CCCCC,count
+EFG:CCCCCC,146,EFG,EFGs fragment count for label CCCCCC,count
+EFG:CCCCCCC,147,EFG,EFGs fragment count for label CCCCCCC,count
+EFG:CCCCCCCC,148,EFG,EFGs fragment count for label CCCCCCCC,count
+EFG:C[n+]1cc[nH]c1,149,EFG,EFGs fragment count for label C[n+]1cc[nH]c1,count
+EFG:H010,150,EFG,EFGs fragment count for label H010,count
+EFG:N,151,EFG,EFGs fragment count for label N,count
+EFG:N#C/N=C(\N)N,152,EFG,EFGs fragment count for label N#C/N=C(\N)N,count
+EFG:N#CC=C(N)O,153,EFG,EFGs fragment count for label N#CC=C(N)O,count
+EFG:N/C=C1/C=CC=N1,154,EFG,EFGs fragment count for label N/C=C1/C=CC=N1,count
+EFG:N/C=C1\N=CC=C1O,155,EFG,EFGs fragment count for label N/C=C1\N=CC=C1O,count
+EFG:N=C(N)N,156,EFG,EFGs fragment count for label N=C(N)N,count
+EFG:N=C(N)NC=O,157,EFG,EFGs fragment count for label N=C(N)NC=O,count
+EFG:N=C(N)NO,158,EFG,EFGs fragment count for label N=C(N)NO,count
+EFG:N=C(N)O,159,EFG,EFGs fragment count for label N=C(N)O,count
+EFG:N=C(N)S,160,EFG,EFGs fragment count for label N=C(N)S,count
+EFG:N=C/N,161,EFG,EFGs fragment count for label N=C/N,count
+EFG:N=C=S,162,EFG,EFGs fragment count for label N=C=S,count
+EFG:N=CN,163,EFG,EFGs fragment count for label N=CN,count
+EFG:N=CO,164,EFG,EFGs fragment count for label N=CO,count
+EFG:N=C\N,165,EFG,EFGs fragment count for label N=C\N,count
+EFG:N=S=O,166,EFG,EFGs fragment count for label N=S=O,count
+EFG:N=c1[nH]c(=O)[nH]c(=O)[nH]1,167,EFG,EFGs fragment count for label N=c1[nH]c(=O)[nH]c(=O)[nH]1,count
+EFG:N=c1[nH]c2ccccc2[nH]1,168,EFG,EFGs fragment count for label N=c1[nH]c2ccccc2[nH]1,count
+EFG:N=c1ccc2c(=O)n3ccccc3nc2[nH]1,169,EFG,EFGs fragment count for label N=c1ccc2c(=O)n3ccccc3nc2[nH]1,count
+EFG:N=c1ccnc2ccccn12,170,EFG,EFGs fragment count for label N=c1ccnc2ccccn12,count
+EFG:NC(=O)C(=CO)C(N)=NS(=O)=O,171,EFG,EFGs fragment count for label NC(=O)C(=CO)C(N)=NS(=O)=O,count
+EFG:NC(=O)C=O,172,EFG,EFGs fragment count for label NC(=O)C=O,count
+EFG:NC(=O)NC=O,173,EFG,EFGs fragment count for label NC(=O)NC=O,count
+EFG:NC(=O)NNS(=O)=O,174,EFG,EFGs fragment count for label NC(=O)NNS(=O)=O,count
+EFG:NC(=O)O,175,EFG,EFGs fragment count for label NC(=O)O,count
+EFG:NC(=S)NC=O,176,EFG,EFGs fragment count for label NC(=S)NC=O,count
+EFG:NC(N)=O,177,EFG,EFGs fragment count for label NC(N)=O,count
+EFG:NC=CC(=O)O,178,EFG,EFGs fragment count for label NC=CC(=O)O,count
+EFG:NC=NS(=O)=O,179,EFG,EFGs fragment count for label NC=NS(=O)=O,count
+EFG:NC=O,180,EFG,EFGs fragment count for label NC=O,count
+EFG:NCNC=O,181,EFG,EFGs fragment count for label NCNC=O,count
+EFG:NN,182,EFG,EFGs fragment count for label NN,count
+EFG:NN1C(=O)C=CC1=O,183,EFG,EFGs fragment count for label NN1C(=O)C=CC1=O,count
+EFG:NNC=O,184,EFG,EFGs fragment count for label NNC=O,count
+EFG:NO,185,EFG,EFGs fragment count for label NO,count
+EFG:NP(=O)(O)O,186,EFG,EFGs fragment count for label NP(=O)(O)O,count
+EFG:NS(=O)=O,187,EFG,EFGs fragment count for label NS(=O)=O,count
+EFG:NS(N)(=O)=O,188,EFG,EFGs fragment count for label NS(N)(=O)=O,count
+EFG:N\C=N/O,189,EFG,EFGs fragment count for label N\C=N/O,count
+EFG:N\C=N/S(=O)=O,190,EFG,EFGs fragment count for label N\C=N/S(=O)=O,count
+EFG:O,191,EFG,EFGs fragment count for label O,count
+EFG:O=C(O)NS(=O)=O,192,EFG,EFGs fragment count for label O=C(O)NS(=O)=O,count
+EFG:O=CC1CO1,193,EFG,EFGs fragment count for label O=CC1CO1,count
+EFG:O=CNC(=O)O,194,EFG,EFGs fragment count for label O=CNC(=O)O,count
+EFG:O=CNC=CC(=O)O,195,EFG,EFGs fragment count for label O=CNC=CC(=O)O,count
+EFG:O=CNC=O,196,EFG,EFGs fragment count for label O=CNC=O,count
+EFG:O=CNCO,197,EFG,EFGs fragment count for label O=CNCO,count
+EFG:O=CNNS(=O)=O,198,EFG,EFGs fragment count for label O=CNNS(=O)=O,count
+EFG:O=CNO,199,EFG,EFGs fragment count for label O=CNO,count
+EFG:O=CNS(=O)=O,200,EFG,EFGs fragment count for label O=CNS(=O)=O,count
+EFG:O=CO,201,EFG,EFGs fragment count for label O=CO,count
+EFG:O=P,202,EFG,EFGs fragment count for label O=P,count
+EFG:O=P(O)O,203,EFG,EFGs fragment count for label O=P(O)O,count
+EFG:O=PO,204,EFG,EFGs fragment count for label O=PO,count
+EFG:O=S(=O)O,205,EFG,EFGs fragment count for label O=S(=O)O,count
+EFG:O=S=O,206,EFG,EFGs fragment count for label O=S=O,count
+EFG:O=[N+][O-],207,EFG,EFGs fragment count for label O=[N+][O-],count
+EFG:O=c1[nH][nH]c2ncncc12,208,EFG,EFGs fragment count for label O=c1[nH][nH]c2ncncc12,count
+EFG:O=c1[nH]c(=O)c2[nH]cnc2[nH]1,209,EFG,EFGs fragment count for label O=c1[nH]c(=O)c2[nH]cnc2[nH]1,count
+EFG:O=c1[nH]c(=O)c2ccccc2[nH]1,210,EFG,EFGs fragment count for label O=c1[nH]c(=O)c2ccccc2[nH]1,count
+EFG:O=c1[nH]c2ccccc2[nH]1,211,EFG,EFGs fragment count for label O=c1[nH]c2ccccc2[nH]1,count
+EFG:O=c1[nH]c2ccccc2c2[nH]cnc12,212,EFG,EFGs fragment count for label O=c1[nH]c2ccccc2c2[nH]cnc12,count
+EFG:O=c1[nH]c2ccccc2o1,213,EFG,EFGs fragment count for label O=c1[nH]c2ccccc2o1,count
+EFG:O=c1[nH]c2cccnc2[nH]1,214,EFG,EFGs fragment count for label O=c1[nH]c2cccnc2[nH]1,count
+EFG:O=c1[nH]c2ccncc2[nH]1,215,EFG,EFGs fragment count for label O=c1[nH]c2ccncc2[nH]1,count
+EFG:O=c1[nH]c2cncnc2[nH]1,216,EFG,EFGs fragment count for label O=c1[nH]c2cncnc2[nH]1,count
+EFG:O=c1[nH]ccc2ccccc12,217,EFG,EFGs fragment count for label O=c1[nH]ccc2ccccc12,count
+EFG:O=c1[nH]cn[nH]1,218,EFG,EFGs fragment count for label O=c1[nH]cn[nH]1,count
+EFG:O=c1[nH]cnc2[nH]ccc12,219,EFG,EFGs fragment count for label O=c1[nH]cnc2[nH]ccc12,count
+EFG:O=c1[nH]cnc2[nH]ncc12,220,EFG,EFGs fragment count for label O=c1[nH]cnc2[nH]ncc12,count
+EFG:O=c1[nH]cnc2ccccc12,221,EFG,EFGs fragment count for label O=c1[nH]cnc2ccccc12,count
+EFG:O=c1[nH]cnc2ccsc12,222,EFG,EFGs fragment count for label O=c1[nH]cnc2ccsc12,count
+EFG:O=c1[nH]cnc2sccc12,223,EFG,EFGs fragment count for label O=c1[nH]cnc2sccc12,count
+EFG:O=c1[nH]cnn2cccc12,224,EFG,EFGs fragment count for label O=c1[nH]cnn2cccc12,count
+EFG:O=c1[nH]cno1,225,EFG,EFGs fragment count for label O=c1[nH]cno1,count
+EFG:O=c1[nH]nc2c3ccccc3[nH]cc1-2,226,EFG,EFGs fragment count for label O=c1[nH]nc2c3ccccc3[nH]cc1-2,count
+EFG:O=c1[nH]ncc2ccccc12,227,EFG,EFGs fragment count for label O=c1[nH]ncc2ccccc12,count
+EFG:O=c1[nH]ncc2cn[nH]c12,228,EFG,EFGs fragment count for label O=c1[nH]ncc2cn[nH]c12,count
+EFG:O=c1c2ccccc2[nH]c2ccccc12,229,EFG,EFGs fragment count for label O=c1c2ccccc2[nH]c2ccccc12,count
+EFG:O=c1cc[nH][nH]1,230,EFG,EFGs fragment count for label O=c1cc[nH][nH]1,count
+EFG:O=c1cc[nH]c(=O)[nH]1,231,EFG,EFGs fragment count for label O=c1cc[nH]c(=O)[nH]1,count
+EFG:O=c1cc[nH]c2ccccc12,232,EFG,EFGs fragment count for label O=c1cc[nH]c2ccccc12,count
+EFG:O=c1cc[nH]c2ccncc12,233,EFG,EFGs fragment count for label O=c1cc[nH]c2ccncc12,count
+EFG:O=c1cc[nH]c2ncccc12,234,EFG,EFGs fragment count for label O=c1cc[nH]c2ncccc12,count
+EFG:O=c1cc[nH]cc1,235,EFG,EFGs fragment count for label O=c1cc[nH]cc1,count
+EFG:O=c1cc[nH]cn1,236,EFG,EFGs fragment count for label O=c1cc[nH]cn1,count
+EFG:O=c1ccc2c(=O)[nH]cnc2[nH]1,237,EFG,EFGs fragment count for label O=c1ccc2c(=O)[nH]cnc2[nH]1,count
+EFG:O=c1ccc2ccccc2[nH]1,238,EFG,EFGs fragment count for label O=c1ccc2ccccc2[nH]1,count
+EFG:O=c1ccc2ccccc2o1,239,EFG,EFGs fragment count for label O=c1ccc2ccccc2o1,count
+EFG:O=c1ccc2cncnc2[nH]1,240,EFG,EFGs fragment count for label O=c1ccc2cncnc2[nH]1,count
+EFG:O=c1cccc2ccccn12,241,EFG,EFGs fragment count for label O=c1cccc2ccccn12,count
+EFG:O=c1cccc[nH]1,242,EFG,EFGs fragment count for label O=c1cccc[nH]1,count
+EFG:O=c1cccn[nH]1,243,EFG,EFGs fragment count for label O=c1cccn[nH]1,count
+EFG:O=c1ccnc[nH]1,244,EFG,EFGs fragment count for label O=c1ccnc[nH]1,count
+EFG:O=c1ccoc2ccccc12,245,EFG,EFGs fragment count for label O=c1ccoc2ccccc12,count
+EFG:O=c1cncc[nH]1,246,EFG,EFGs fragment count for label O=c1cncc[nH]1,count
+EFG:O=c1nccc[nH]1,247,EFG,EFGs fragment count for label O=c1nccc[nH]1,count
+EFG:O=c1ncsc2ccccc12,248,EFG,EFGs fragment count for label O=c1ncsc2ccccc12,count
+EFG:OCO,249,EFG,EFGs fragment count for label OCO,count
+EFG:S,250,EFG,EFGs fragment count for label S,count
+EFG:[N+],251,EFG,EFGs fragment count for label [N+],count
+EFG:[O-][S+],252,EFG,EFGs fragment count for label [O-][S+],count
+EFG:[O-][n+]1ccccc1,253,EFG,EFGs fragment count for label [O-][n+]1ccccc1,count
+EFG:c1c[nH]cn1,254,EFG,EFGs fragment count for label c1c[nH]cn1,count
+EFG:c1c[nH]nn1,255,EFG,EFGs fragment count for label c1c[nH]nn1,count
+EFG:c1cc2[nH]ccc2cn1,256,EFG,EFGs fragment count for label c1cc2[nH]ccc2cn1,count
+EFG:c1cc2[nH]cnc2cn1,257,EFG,EFGs fragment count for label c1cc2[nH]cnc2cn1,count
+EFG:c1cc2c(ncc3nc[nH]c32)[nH]1,258,EFG,EFGs fragment count for label c1cc2c(ncc3nc[nH]c32)[nH]1,count
+EFG:c1cc2c(ncc3nn[nH]c32)[nH]1,259,EFG,EFGs fragment count for label c1cc2c(ncc3nn[nH]c32)[nH]1,count
+EFG:c1cc2cc[nH]c2cn1,260,EFG,EFGs fragment count for label c1cc2cc[nH]c2cn1,count
+EFG:c1cc2cncnn2c1,261,EFG,EFGs fragment count for label c1cc2cncnn2c1,count
+EFG:c1cc2sccc2[nH]1,262,EFG,EFGs fragment count for label c1cc2sccc2[nH]1,count
+EFG:c1cc[nH]c1,263,EFG,EFGs fragment count for label c1cc[nH]c1,count
+EFG:c1ccc2[nH]ccc2c1,264,EFG,EFGs fragment count for label c1ccc2[nH]ccc2c1,count
+EFG:c1ccc2[nH]cnc2c1,265,EFG,EFGs fragment count for label c1ccc2[nH]cnc2c1,count
+EFG:c1ccc2[nH]ncc2c1,266,EFG,EFGs fragment count for label c1ccc2[nH]ncc2c1,count
+EFG:c1ccc2[nH]nnc2c1,267,EFG,EFGs fragment count for label c1ccc2[nH]nnc2c1,count
+EFG:c1ccc2c(c1)[nH]c1ccccc12,268,EFG,EFGs fragment count for label c1ccc2c(c1)[nH]c1ccccc12,count
+EFG:c1ccc2c(c1)[nH]c1cccnc12,269,EFG,EFGs fragment count for label c1ccc2c(c1)[nH]c1cccnc12,count
+EFG:c1ccc2c(c1)[nH]c1cncnc12,270,EFG,EFGs fragment count for label c1ccc2c(c1)[nH]c1cncnc12,count
+EFG:c1ccc2c(c1)[nH]c1ncncc12,271,EFG,EFGs fragment count for label c1ccc2c(c1)[nH]c1ncncc12,count
+EFG:c1ccc2c(c1)nc1ccccn12,272,EFG,EFGs fragment count for label c1ccc2c(c1)nc1ccccn12,count
+EFG:c1ccc2c(c1)ncn1ncnc21,273,EFG,EFGs fragment count for label c1ccc2c(c1)ncn1ncnc21,count
+EFG:c1ccc2ccccc2c1,274,EFG,EFGs fragment count for label c1ccc2ccccc2c1,count
+EFG:c1ccc2cnccc2c1,275,EFG,EFGs fragment count for label c1ccc2cnccc2c1,count
+EFG:c1ccc2cnncc2c1,276,EFG,EFGs fragment count for label c1ccc2cnncc2c1,count
+EFG:c1ccc2n[nH]cc2c1,277,EFG,EFGs fragment count for label c1ccc2n[nH]cc2c1,count
+EFG:c1ccc2ncccc2c1,278,EFG,EFGs fragment count for label c1ccc2ncccc2c1,count
+EFG:c1ccc2nccnc2c1,279,EFG,EFGs fragment count for label c1ccc2nccnc2c1,count
+EFG:c1ccc2ncncc2c1,280,EFG,EFGs fragment count for label c1ccc2ncncc2c1,count
+EFG:c1ccc2occc2c1,281,EFG,EFGs fragment count for label c1ccc2occc2c1,count
+EFG:c1ccc2ocnc2c1,282,EFG,EFGs fragment count for label c1ccc2ocnc2c1,count
+EFG:c1ccc2oncc2c1,283,EFG,EFGs fragment count for label c1ccc2oncc2c1,count
+EFG:c1ccc2sccc2c1,284,EFG,EFGs fragment count for label c1ccc2sccc2c1,count
+EFG:c1ccc2scnc2c1,285,EFG,EFGs fragment count for label c1ccc2scnc2c1,count
+EFG:c1ccccc1,286,EFG,EFGs fragment count for label c1ccccc1,count
+EFG:c1ccn2ccnc2c1,287,EFG,EFGs fragment count for label c1ccn2ccnc2c1,count
+EFG:c1ccn2cnnc2c1,288,EFG,EFGs fragment count for label c1ccn2cnnc2c1,count
+EFG:c1ccn2nccc2c1,289,EFG,EFGs fragment count for label c1ccn2nccc2c1,count
+EFG:c1ccn2ncnc2c1,290,EFG,EFGs fragment count for label c1ccn2ncnc2c1,count
+EFG:c1ccncc1,291,EFG,EFGs fragment count for label c1ccncc1,count
+EFG:c1ccnnc1,292,EFG,EFGs fragment count for label c1ccnnc1,count
+EFG:c1ccoc1,293,EFG,EFGs fragment count for label c1ccoc1,count
+EFG:c1ccsc1,294,EFG,EFGs fragment count for label c1ccsc1,count
+EFG:c1cn2ccnc2cn1,295,EFG,EFGs fragment count for label c1cn2ccnc2cn1,count
+EFG:c1cn2ccsc2n1,296,EFG,EFGs fragment count for label c1cn2ccsc2n1,count
+EFG:c1cn2ncsc2n1,297,EFG,EFGs fragment count for label c1cn2ncsc2n1,count
+EFG:c1cn[nH]c1,298,EFG,EFGs fragment count for label c1cn[nH]c1,count
+EFG:c1cn[nH]n1,299,EFG,EFGs fragment count for label c1cn[nH]n1,count
+EFG:c1cnc2[nH]ccc2c1,300,EFG,EFGs fragment count for label c1cnc2[nH]ccc2c1,count
+EFG:c1cnc2[nH]cnc2c1,301,EFG,EFGs fragment count for label c1cnc2[nH]cnc2c1,count
+EFG:c1cnc2[nH]ncc2c1,302,EFG,EFGs fragment count for label c1cnc2[nH]ncc2c1,count
+EFG:c1cnc2cc[nH]c2c1,303,EFG,EFGs fragment count for label c1cnc2cc[nH]c2c1,count
+EFG:c1cnc2cccnc2c1,304,EFG,EFGs fragment count for label c1cnc2cccnc2c1,count
+EFG:c1cnc2ccnn2c1,305,EFG,EFGs fragment count for label c1cnc2ccnn2c1,count
+EFG:c1cnc2nc[nH]c2c1,306,EFG,EFGs fragment count for label c1cnc2nc[nH]c2c1,count
+EFG:c1cnc2nccn2c1,307,EFG,EFGs fragment count for label c1cnc2nccn2c1,count
+EFG:c1cnc2ncnn2c1,308,EFG,EFGs fragment count for label c1cnc2ncnn2c1,count
+EFG:c1cnc2occc2c1,309,EFG,EFGs fragment count for label c1cnc2occc2c1,count
+EFG:c1cnc2sccc2c1,310,EFG,EFGs fragment count for label c1cnc2sccc2c1,count
+EFG:c1cnc2scnc2c1,311,EFG,EFGs fragment count for label c1cnc2scnc2c1,count
+EFG:c1cnccn1,312,EFG,EFGs fragment count for label c1cnccn1,count
+EFG:c1cncnc1,313,EFG,EFGs fragment count for label c1cncnc1,count
+EFG:c1cnn2ccnc2c1,314,EFG,EFGs fragment count for label c1cnn2ccnc2c1,count
+EFG:c1cnn2cnnc2c1,315,EFG,EFGs fragment count for label c1cnn2cnnc2c1,count
+EFG:c1cnncn1,316,EFG,EFGs fragment count for label c1cnncn1,count
+EFG:c1cnoc1,317,EFG,EFGs fragment count for label c1cnoc1,count
+EFG:c1cnon1,318,EFG,EFGs fragment count for label c1cnon1,count
+EFG:c1cocn1,319,EFG,EFGs fragment count for label c1cocn1,count
+EFG:c1cscn1,320,EFG,EFGs fragment count for label c1cscn1,count
+EFG:c1nc[nH]n1,321,EFG,EFGs fragment count for label c1nc[nH]n1,count
+EFG:c1ncc2[nH]cnc2n1,322,EFG,EFGs fragment count for label c1ncc2[nH]cnc2n1,count
+EFG:c1ncc2[nH]ncc2n1,323,EFG,EFGs fragment count for label c1ncc2[nH]ncc2n1,count
+EFG:c1ncc2cc[nH]c2n1,324,EFG,EFGs fragment count for label c1ncc2cc[nH]c2n1,count
+EFG:c1ncc2ccsc2n1,325,EFG,EFGs fragment count for label c1ncc2ccsc2n1,count
+EFG:c1ncc2cn[nH]c2n1,326,EFG,EFGs fragment count for label c1ncc2cn[nH]c2n1,count
+EFG:c1ncc2nc[nH]c2n1,327,EFG,EFGs fragment count for label c1ncc2nc[nH]c2n1,count
+EFG:c1ncc2sccc2n1,328,EFG,EFGs fragment count for label c1ncc2sccc2n1,count
+EFG:c1ncn2nccc2n1,329,EFG,EFGs fragment count for label c1ncn2nccc2n1,count
+EFG:c1ncncn1,330,EFG,EFGs fragment count for label c1ncncn1,count
+EFG:c1ncon1,331,EFG,EFGs fragment count for label c1ncon1,count
+EFG:c1ncsn1,332,EFG,EFGs fragment count for label c1ncsn1,count
+EFG:c1nn[nH]n1,333,EFG,EFGs fragment count for label c1nn[nH]n1,count
+EFG:c1nnc[nH]1,334,EFG,EFGs fragment count for label c1nnc[nH]1,count
+EFG:c1nnco1,335,EFG,EFGs fragment count for label c1nnco1,count
+EFG:c1nncs1,336,EFG,EFGs fragment count for label c1nncs1,count
+EFG:c1nnn[nH]1,337,EFG,EFGs fragment count for label c1nnn[nH]1,count
+EFG:other,338,EFG,Count of EFG fragments outside the training vocabulary,count

@@ -1,0 +1,7 @@
+{
+  "colsample_bylevel": 0.6268768131044108,
+  "depth": 12,
+  "l2_leaf_reg": 6.420913209435309,
+  "learning_rate": 0.07559722472681978,
+  "min_child_samples": 54
+}

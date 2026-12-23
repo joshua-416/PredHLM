@@ -1,0 +1,14 @@
+{
+  "hidden_size": 384,
+  "depth": 2,
+  "dropout": 0.2581911624318542,
+  "ffn_num_layers": 2,
+  "ffn_hidden_size": 384,
+  "activation": "PReLU",
+  "batch_size": 128,
+  "init_lr": 4.532698532061604e-06,
+  "max_lr": 0.00019567847659453965,
+  "final_lr": 8.097421397591983e-05,
+  "warmup_epochs": 2.0,
+  "attention_dim": 128
+}

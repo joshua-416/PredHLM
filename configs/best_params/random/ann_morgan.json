@@ -1,0 +1,14 @@
+{
+  "activation": "relu",
+  "alpha": 0.0015142361626656563,
+  "learning_rate_init": 0.0004790740507888686,
+  "hidden_layer_sizes": [
+    510,
+    510,
+    510
+  ],
+  "max_iter": 1000,
+  "early_stopping": true,
+  "validation_fraction": 0.1,
+  "n_iter_no_change": 20
+}
